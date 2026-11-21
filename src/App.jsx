@@ -7,7 +7,7 @@ function App() {
   return (
     <div className="mainbody">
       <Navbar></Navbar>
-      <h1>App</h1>
+      <h1>Ryka and Paarth</h1>
       <Card>
         <h3>Card 1</h3>
       </Card>

@@ -1,4 +1,4 @@
-
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
 *{
     box-sizing: border-box;
     padding: 0;
@@ -7,4 +7,20 @@
 #root,html,body{
     min-height: 100vh;
     width:100%;
+    font-family: "Figtree", "Helvetica Neue", Helvetica, sans-serif;
+    background-color: var(--background-color);
+}
+:root{
+    --font-color:#694F5D;
+    --card-color:#FFE5D4;
+    --background-color:#BFD3C1;
+    
+}
+h1{
+    color: var(--font-color);
+    font-size: 56px;
+    text-align: center;
+    font-weight: 500;
+    margin-top: 30px;
+    margin-bottom: 30px;
 }
