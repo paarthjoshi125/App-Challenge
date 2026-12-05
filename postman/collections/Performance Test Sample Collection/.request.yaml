@@ -1,0 +1,42 @@
+$kind: http-request
+name: ""
+url: https://apidocs.geoapify.com/playground/places/?categories=service.recycling&conditions=named&map=12.010324063903722%2F33.86131697288984%2F-118.39902699999999&numberOfResults=50&name&city&country&formatted#radius
+method: GET
+queryParams:
+  - key: categories
+    value: service.recycling
+    disabled: false
+    description: ""
+  - key: conditions
+    value: named
+    disabled: false
+    description: ""
+  - key: map
+    value: 12.010324063903722%2F33.86131697288984%2F-118.39902699999999
+    disabled: false
+    description: ""
+  - key: numberOfResults
+    value: "50"
+    disabled: false
+    description: ""
+  - key: name
+    value: null
+    disabled: false
+    description: ""
+  - key: city
+    value: null
+    disabled: false
+    description: ""
+  - key: country
+    value: null
+    disabled: false
+    description: ""
+  - key: formatted
+    value: null
+    disabled: false
+    description: ""
+auth:
+  type: apikey
+  credentials:
+    key: 5c07**0b26
+order: 1000
