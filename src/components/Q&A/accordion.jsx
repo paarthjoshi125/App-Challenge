@@ -21,11 +21,11 @@ export default function QA() {
     <div>
       <h2>Common Questions</h2>
       <button class="accordion" onClick={handle_click1}>
-        Section 1
+        What is the difference between upcycling and recycling?
       </button>
       {isClicked1 && (
         <div class="panel">
-          <p>Lorem ipsum...</p>
+          <p>Both processes turn old, used materials into a new, purposeful products. However, recycling requires the materials to be broken down whereas upcycling doesn't. </p>
         </div>
       )}
 

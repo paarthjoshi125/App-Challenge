@@ -3,17 +3,19 @@
   color: #000000;
   cursor: pointer;
   padding: 18px;
-  width: 100%;
-  text-align: left;
+  width: 40%;
+  text-align: center;
   outline: none;
   transition: 0.4s;
-  border: 1px solid black;
-  border-bottom: none;
+  /* border: 1px solid black; */
+  display: flex;
+  
+  
 }
 
 /* Add a background color to the button if it is clicked on (add the .active class with JS), and when you move the mouse over it (hover) */
 .active, .accordion:hover {
-  background-color: #ffffff;
+  /* background-color: #f40a0a; */
 }
 
 /* Style the accordion panel. Note: hidden by default */
@@ -24,6 +26,13 @@
   background-color: #EFC7C2;
   /* display: none; */
   overflow: hidden;
+  width: 40%;
+}
+button.accordion{
+  font-size: 20px;
+  font-weight: 600;
+  /* border-bottom: 3px dashed black; */
+  border-top: 3px dashed black;
 }
 
 /*
