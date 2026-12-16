@@ -22,6 +22,11 @@ export default function QA() {
     setIsClicked4(!isClicked4);
     console.log("check", event.target);
   };
+  const [isClicked5, setIsClicked5] = useState(false);
+  const handle_click5 = (event) => {
+    setIsClicked5(!isClicked5);
+    console.log("check", event.target);
+  };
   return (
     <div class="questions">
       <h2>Common Questions</h2>
@@ -66,7 +71,18 @@ export default function QA() {
       {isClicked4 && (
         <div class="panel">
           <p>
-            The best materials and items to upcycle are glass jars / bottles, cardboard boxes, old clothing and metal cans.
+            The best materials and items to upcycle are glass jars / bottles,
+            cardboard boxes, old clothing and metal cans.
+          </p>
+        </div>
+      )}
+      <button class="accordion" onClick={handle_click5}>
+        What can I make with upcycling?
+      </button>
+      {isClicked5 && (
+        <div class="panel">
+          <p>
+            You can make anything from 
           </p>
         </div>
       )}
