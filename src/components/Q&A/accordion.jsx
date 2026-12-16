@@ -82,7 +82,7 @@ export default function QA() {
       {isClicked5 && (
         <div class="panel">
           <p>
-            You can make anything from 
+            You can make anything from plant pots to bags.
           </p>
         </div>
       )}
