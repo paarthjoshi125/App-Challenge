@@ -17,32 +17,57 @@ export default function QA() {
     setIsClicked3(!isClicked3);
     console.log("check", event.target);
   };
+  const [isClicked4, setIsClicked4] = useState(false);
+  const handle_click4 = (event) => {
+    setIsClicked4(!isClicked4);
+    console.log("check", event.target);
+  };
   return (
-    <div>
+    <div class="questions">
       <h2>Common Questions</h2>
       <button class="accordion" onClick={handle_click1}>
         What is the difference between upcycling and recycling?
       </button>
       {isClicked1 && (
         <div class="panel">
-          <p>Both processes turn old, used materials into a new, purposeful products. However, recycling requires the materials to be broken down whereas upcycling doesn't. </p>
+          <p>
+            Both processes turn old, used materials into a new, purposeful
+            products. However, recycling requires the materials to be broken
+            down whereas upcycling doesn't.{" "}
+          </p>
         </div>
       )}
 
       <button class="accordion" onClick={handle_click2}>
-        Section 2
+        What are the benefits of upcycling and recycling?
       </button>
       {isClicked2 && (
         <div class="panel">
-          <p>Lorem ipsum...</p>
+          <p>
+            Some benefits include saving money, less waste, less pollution and
+            supporting local buisnesses.
+          </p>
         </div>
       )}
       <button class="accordion" onClick={handle_click3}>
-        Section 3
+        What materials and items are best to recycle?
       </button>
       {isClicked3 && (
         <div class="panel">
-          <p>Lorem ipsum...</p>
+          <p>
+            The best materials and items to recycle are aluminum / steel cans,
+            clean paper, flattened cardboard and select plastics.
+          </p>
+        </div>
+      )}
+      <button class="accordion" onClick={handle_click4}>
+        What materials and items are best to upcycle?
+      </button>
+      {isClicked4 && (
+        <div class="panel">
+          <p>
+            The best materials and items to upcycle are glass jars / bottles, cardboard boxes, old clothing and metal cans.
+          </p>
         </div>
       )}
     </div>
