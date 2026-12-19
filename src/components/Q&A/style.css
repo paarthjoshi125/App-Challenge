@@ -24,20 +24,20 @@ h2{
 /* Style the accordion panel. Note: hidden by default */
 .panel {
   padding: 0 18px;
-  border-left: 2px solid black;
-  border-right: 2px solid black;
-  border-radius: 5px;
-  background-color: #EFC7C2;
+  /* border-left: 2px solid black;
+  border-right: 2px solid black; */
+  
+  background-color: var(--card-color);
   /* display: none; */
   overflow: hidden;
   width: 40%;
-  color: #694F5D;
+  color: var(--font-color);
 }
 button.accordion{
   font-size: 20px;
   font-weight: 600;
-   
-  /* border-bottom: 3px dashed black; */
+   border-radius: 5px;
+  border-bottom: 3px solid #FFF8E8;
   /* border-top: 3px dashed black; */
 }
 .questions{

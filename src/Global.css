@@ -18,10 +18,15 @@
     
 }
 h1{
-    color: var(--font-color);
-    font-size: 56px;
+    color:#FFF8E8 ;
+    font-size: 100px;
     text-align: center;
     font-weight: 500;
-    margin-top: 30px;
+    /* margin-top: 30px; */
     margin-bottom: 30px;
+    
 }
+.title{
+    background-image:url("assets/forest.jpg");
+}
+
